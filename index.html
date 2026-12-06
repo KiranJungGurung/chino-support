@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Support for Chino, the AI gift and idea planner for iPhone. Restore Chino Pro, manage birthday reminders, and read how your lists stay on your device.">
+  <meta name="color-scheme" content="light">
+  <title>Chino — AI Gift &amp; Idea Planner Support</title>
+  <style>
+    :root {
+      --text: #1d1d1f;
+      --secondary: #6e6e73;
+      --link: #0066cc;
+      --line: #d2d2d7;
+      --canvas: #f5f5f7;
+      --paper: #ffffff;
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { -webkit-text-size-adjust: 100%; }
+
+    body {
+      margin: 0;
+      background: var(--canvas);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.47;
+      letter-spacing: -0.022em;
+    }
+
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    a:focus-visible {
+      outline: 2px solid var(--link);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    .nav {
+      background: rgba(255, 255, 255, 0.86);
+      border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+      backdrop-filter: saturate(180%) blur(20px);
+    }
+
+    .nav-inner,
+    .wrap {
+      width: min(720px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 52px;
+    }
+
+    .brand {
+      color: var(--text);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      font-size: 14px;
+    }
+
+    .nav-links a[aria-current="page"] {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    main { padding: 56px 0 80px; }
+
+    h1 {
+      margin: 0 0 16px;
+      font-size: clamp(32px, 5vw, 44px);
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+    }
+
+    .lede {
+      margin: 0 0 40px;
+      color: var(--secondary);
+      font-size: 19px;
+      line-height: 1.42;
+      letter-spacing: -0.02em;
+    }
+
+    .card {
+      background: var(--paper);
+      border-radius: var(--radius);
+      padding: 8px 28px;
+    }
+
+    details {
+      border-bottom: 1px solid var(--line);
+    }
+
+    details:last-child { border-bottom: 0; }
+
+    summary {
+      cursor: pointer;
+      list-style: none;
+      padding: 22px 28px 22px 0;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      position: relative;
+    }
+
+    summary::-webkit-details-marker { display: none; }
+
+    summary::after {
+      content: "+";
+      position: absolute;
+      right: 0;
+      top: 20px;
+      color: var(--secondary);
+      font-weight: 400;
+      font-size: 22px;
+      line-height: 1;
+    }
+
+    details[open] summary::after { content: "–"; }
+
+    details p {
+      margin: 0 0 22px;
+      color: var(--secondary);
+    }
+
+    .contact {
+      margin-top: 36px;
+      padding: 28px;
+      background: var(--paper);
+      border-radius: var(--radius);
+    }
+
+    .contact h2 {
+      margin: 0 0 8px;
+      font-size: 21px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+
+    .contact p { margin: 0; color: var(--secondary); }
+
+    footer {
+      padding: 8px 0 40px;
+      color: var(--secondary);
+      font-size: 12px;
+    }
+
+    footer .wrap {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 600px) {
+      .card, .contact { padding-left: 20px; padding-right: 20px; }
+      .card { padding-left: 20px; }
+      summary { padding-right: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">Chino</a>
+      <nav class="nav-links" aria-label="Site">
+        <a href="index.html" aria-current="page">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <h1>Chino — AI Gift &amp; Idea Planner Support</h1>
+      <p class="lede">Chino keeps gift ideas, plans, and birthday reminders for the people you care about. Lists live on your iPhone. Suggestions are optional, and Chino Pro is billed by Apple.</p>
+
+      <section class="card" aria-label="Frequently asked questions">
+        <details>
+          <summary>Restoring Chino Pro purchases</summary>
+          <p>Open Settings in Chino and tap Restore Purchases. Use the same Apple ID that bought Chino Pro. Monthly, annual, and lifetime purchases unlock on that Apple ID after a successful restore. If nothing returns, confirm the App Store is signed in to that Apple ID, then try again.</p>
+        </details>
+        <details>
+          <summary>Managing birthday reminders</summary>
+          <p>Birthday reminders are scheduled on your iPhone: one week before, and at 9:00 a.m. local time on the morning of the birthday. Turn them on or off in Chino Settings. If reminders stay silent, open iOS Settings → Chino → Notifications and allow alerts.</p>
+        </details>
+        <details>
+          <summary>Local data privacy</summary>
+          <p>People, notes, and gift ideas are stored on your device. Chino does not require an account. When you ask for ideas, the request sent to Google Gemini does not include your name or your contacts. Read the <a href="privacy.html">privacy policy</a> for the full description.</p>
+        </details>
+      </section>
+
+      <section class="contact">
+        <h2>Contact</h2>
+        <p>Email <a href="mailto:support@kiranjunggurung.dev">support@kiranjunggurung.dev</a> and include your iOS version and a short description of what you expected to happen.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Chino · Kiran Gurung</span>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+  </footer>
+</body>
+</html>

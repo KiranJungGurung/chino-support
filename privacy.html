@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for Chino. Local-first gift lists, no account, anonymous Gemini prompts, Apple StoreKit 2 billing, and on-device Face ID.">
+  <meta name="color-scheme" content="light">
+  <title>Privacy Policy for Chino</title>
+  <style>
+    :root {
+      --text: #1d1d1f;
+      --secondary: #6e6e73;
+      --link: #0066cc;
+      --line: #d2d2d7;
+      --canvas: #f5f5f7;
+      --paper: #ffffff;
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { -webkit-text-size-adjust: 100%; }
+
+    body {
+      margin: 0;
+      background: var(--canvas);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.47;
+      letter-spacing: -0.022em;
+    }
+
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    a:focus-visible {
+      outline: 2px solid var(--link);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    .nav {
+      background: rgba(255, 255, 255, 0.86);
+      border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+      backdrop-filter: saturate(180%) blur(20px);
+    }
+
+    .nav-inner,
+    .wrap {
+      width: min(720px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 52px;
+    }
+
+    .brand {
+      color: var(--text);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      font-size: 14px;
+    }
+
+    .nav-links a[aria-current="page"] {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    main { padding: 56px 0 72px; }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(32px, 5vw, 44px);
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+    }
+
+    .meta {
+      margin: 0 0 36px;
+      color: var(--secondary);
+      font-size: 15px;
+    }
+
+    article {
+      background: var(--paper);
+      border-radius: var(--radius);
+      padding: 8px 28px 12px;
+    }
+
+    section {
+      padding: 22px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    section:last-child { border-bottom: 0; }
+
+    h2 {
+      margin: 0 0 8px;
+      font-size: 21px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+
+    p { margin: 0; color: var(--secondary); }
+
+    footer {
+      padding: 28px 0 40px;
+      color: var(--secondary);
+      font-size: 12px;
+    }
+
+    footer .wrap {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 600px) {
+      article { padding-left: 20px; padding-right: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">Chino</a>
+      <nav class="nav-links" aria-label="Site">
+        <a href="index.html">Support</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <h1>Privacy Policy for Chino</h1>
+      <p class="meta">Effective Date: December 6, 2026<br>Developer: Kiran Gurung</p>
+
+      <article>
+        <section>
+          <h2>Overview</h2>
+          <p>Chino is an iPhone app for planning gifts and ideas. It is designed to work without an account. This policy describes what stays on your device, what is sent when you ask for suggestions, and how purchases and Face ID are handled.</p>
+        </section>
+
+        <section>
+          <h2>No account</h2>
+          <p>Chino does not require an Apple ID inside the app, an email address, or any other account to create lists. You can use Chino without signing in to a Chino service. There is no Chino account to create or delete.</p>
+        </section>
+
+        <section>
+          <h2>Local-first storage</h2>
+          <p>People, gift ideas, prices, notes, interests, and birthdays are stored on your iPhone with SwiftData. Chino does not upload those lists to a developer server and does not sync them with CloudKit. Uninstalling Chino removes this on-device store. Birthday reminders are scheduled locally by iOS and are not sent to a push server.</p>
+        </section>
+
+        <section>
+          <h2>Gift suggestions</h2>
+          <p>Suggestions are optional. After you agree in the app, Chino sends a prompt to Google Gemini AI using the model gemini-3.5-flash-lite. Prompt handling is anonymous: Chino does not send your name, your contacts, or recipient names. The request is limited to non-identifying details such as interests, occasion, budget, and style notes. Google processes that request under its own terms. Chino does not attach an API token, account identifier, or contact list to the prompt.</p>
+        </section>
+
+        <section>
+          <h2>Purchases</h2>
+          <p>Chino Pro is sold and billed by Apple using StoreKit 2. Apple processes the payment. Chino does not receive your card number, billing address, or full payment receipt. The app reads the current StoreKit entitlement so it can tell whether Chino Pro is active for the monthly plan, the annual plan, or the lifetime purchase.</p>
+        </section>
+
+        <section>
+          <h2>Face ID</h2>
+          <p>If you turn on Lock with Face ID, Chino asks iOS to authenticate you on the device. Face ID, Touch ID, or the device passcode is handled by Apple’s LocalAuthentication. Biometric data never leaves the Secure Enclave and is not sent to the developer. Chino only learns whether authentication succeeded.</p>
+        </section>
+
+        <section>
+          <h2>Contact</h2>
+          <p>Questions about this policy can be sent to <a href="mailto:support@kiranjunggurung.dev">support@kiranjunggurung.dev</a>. If this policy changes, the effective date at the top of this page will be updated.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Chino · Kiran Gurung</span>
+      <a href="index.html">Support</a>
+    </div>
+  </footer>
+</body>
+</html>
